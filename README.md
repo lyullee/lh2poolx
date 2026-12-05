@@ -9,6 +9,15 @@ The package makes the source assumption explicit. It does not silently replace
 unknown liquid deposition, pool growth, inventory, or drainage with a fitted
 parameter.
 
+<!-- readme-navigation:start -->
+**On this page**
+
+- **Scope** · [1. Select the appropriate calculation route](#1-select-the-appropriate-calculation-route) · [6. Output fields](#6-output-fields)
+- **Getting started** · [2. Install](#2-install) · [3. Route 1: declared release and deposition fraction](#3-route-1-declared-release-and-deposition-fraction) · [4. Route 2: declared observed footprint](#4-route-2-declared-observed-footprint)
+- **Evidence and limitations** · [7. Substrate and physical limits](#7-substrate-and-physical-limits) · [8. Error handling and reproducibility](#8-error-handling-and-reproducibility)
+- **License and citation** · [9. Citation and license](#9-citation-and-license)
+<!-- readme-navigation:end -->
+
 ## 1. Select the appropriate calculation route
 
 | Information available to the analyst | Function | Meaning of its output |
